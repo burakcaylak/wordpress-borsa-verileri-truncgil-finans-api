@@ -1,0 +1,171 @@
+/* Kurumsal font */
+@font-face {
+  font-family: 'Futura PT W02 Book';
+  src: url('/font/futura-pt-w02-book.woff2') format('woff2'),
+       url('/font/futura-pt-w02-book.woff') format('woff'),
+       url('/font/futura-pt-w02-book.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.bv-ticker {
+  --bv-bg: #0033a1;
+  --bv-text: #ffffff;
+  --bv-accent: #6dd400;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bv-bg);
+  color: var(--bv-text);
+  padding: 10px 14px;
+  overflow: hidden;
+  font: 600 14px/1.45 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  border-radius: 0.3rem;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
+}
+
+.bv-ticker__title {
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 12px;
+  opacity: 0.95;
+}
+
+.bv-ticker__meta {
+  white-space: nowrap;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.bv-ticker__track {
+  overflow: hidden;
+  flex: 1;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.bv-ticker__inner {
+  display: inline-flex;
+  gap: 28px;
+  animation: bv-marquee var(--bv-speed, 60s) linear infinite;
+}
+
+.bv-ticker__item {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.bv-ticker__item strong {
+  font-size: 13.5px;
+  letter-spacing: 0.2px;
+}
+
+.bv-ticker__price {
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.bv-ticker__change {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.bv-change--up,
+.bv-ticker__change.bv-change--up {
+  background: rgba(43, 177, 73, 0.12);
+  color: #2bb149;
+}
+
+.bv-change--down,
+.bv-ticker__change.bv-change--down {
+  background: rgba(220, 38, 38, 0.12);
+  color: #dc2626;
+}
+
+.bv-change--flat,
+.bv-ticker__change.bv-change--flat {
+  background: rgba(255, 255, 255, 0.12);
+  color: #d1d5db;
+}
+
+@keyframes bv-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.bv-table-wrap {
+  overflow-x: auto;
+  margin: 14px 0;
+}
+
+.bv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.bv-group {
+  margin: 0;
+}
+
+.bv-group__title {
+  font: 700 14px/1.4 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #0033a1;
+  margin: 0 0 10px 2px;
+}
+
+.bv-meta {
+  font: 500 12px/1.4 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #0b1b2b;
+  margin: 0 0 8px 0;
+  opacity: 0.9;
+}
+
+.bv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 14px/1.6 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #ffffff;
+  color: #111827;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e3e7f4;
+}
+
+.bv-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 700;
+  letter-spacing: 0.18px;
+  background: #0033a1;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.bv-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e3e7f4;
+}
+
+.bv-table tr:last-child td {
+  border-bottom: none;
+}
+
+.bv-table tr:hover td {
+  background: #f5f8ff;
+}
+
+.bv-change {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+

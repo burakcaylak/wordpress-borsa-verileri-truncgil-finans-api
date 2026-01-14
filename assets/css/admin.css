@@ -1,0 +1,67 @@
+@font-face {
+  font-family: 'Futura PT W02 Book';
+  src: url('/font/futura-pt-w02-book.woff2') format('woff2'),
+       url('/font/futura-pt-w02-book.woff') format('woff'),
+       url('/font/futura-pt-w02-book.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.bv-wrap {
+  font-family: 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #0b1b2b;
+}
+
+.bv-card {
+  background: #ffffff;
+  border: 1px solid #e3e7f4;
+  border-radius: 0.3rem;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0, 51, 161, 0.08);
+  max-width: 920px;
+}
+
+.bv-wrap h1 {
+  font-weight: 700;
+  color: #0033a1;
+}
+
+.bv-form-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bv-form-table th {
+  text-align: left;
+  width: 240px;
+  padding: 12px 0 8px;
+  font-weight: 600;
+}
+
+.bv-form-table td {
+  padding: 8px 0 14px;
+}
+
+.bv-input,
+.bv-input-color {
+  width: 320px;
+  max-width: 100%;
+}
+
+.bv-description {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.bv-badge {
+  display: inline-block;
+  background: #0033a1;
+  color: #ffffff;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
